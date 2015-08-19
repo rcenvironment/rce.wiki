@@ -1,4 +1,4 @@
-##### RCE 6.3.0 (released at 29.07.2015)
+##### RCE 6.3.0 (released at 29 July 2015)
 
 ###### Synopsis
 
