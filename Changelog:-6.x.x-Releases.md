@@ -51,4 +51,4 @@
 
 ***
 
-[Changelog of older versions]()
+[Changelog of older versions](https://github.com/rcenvironment/rce/wiki/Changelog-Overview)
