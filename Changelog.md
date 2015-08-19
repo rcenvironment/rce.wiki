@@ -48,3 +48,7 @@
 * Increased the heap size setting for RCE instances running on 32-bit Java by 20%
 * Various minor bugfixes and improvements
 * Reduced debug log output volume to make it easier to inspect
+
+***
+
+[Changelog of older versions]()
