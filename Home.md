@@ -11,5 +11,5 @@ On Linux, .deb/.rpm packages as well as a single zip file is provided to set up 
 
 ##### Changelog
 
-See [this page in this GitHub Wiki](https://github.com/rcenvironment/rce/wiki/Changelog) for a list of changes that are immediately visible to end users. For a more complete, but also more technical changelog, see [this page in Mantis](https://www.sistec.dlr.de/mantis/changelog_page.php), our issue tracking system.
+See [this page in this GitHub Wiki](https://github.com/rcenvironment/rce/wiki/Changelog:-6.x.x-Releases) for a list of changes that are immediately visible to end users. For a more complete, but also more technical changelog, see [this page in Mantis](https://www.sistec.dlr.de/mantis/changelog_page.php), our issue tracking system.
 
