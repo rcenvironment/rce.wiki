@@ -173,3 +173,7 @@
 * Switched to Java 7 (i.e., Java 7 or higher is required to execute RCE 5.0.0 and above)
 * Added a separate log file that only lists warnings and errors (warnings.log)
 * The location of the instance data directory (including the data management's storage) can now be freely configured; it is no longer restricted to be inside "<user home>/.rce" 
+
+***
+***
+[Changelog of other versions](https://github.com/rcenvironment/rce/wiki/Changelog-Overview)
