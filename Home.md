@@ -1,6 +1,6 @@
-RCE is a distributed, workflow-driven integration environment. It is used by engineers and scientists to design and simulate complex systems (e.g., aircraft, ships, or satellites) by using and integrating their own design and simulation tools.
+RCE is a distributed, workflow-driven integration environment. It is used by engineers and scientists to analyze, optimize, and design complex systems (e.g., aircraft, ships, or satellites) by using and integrating their own design and simulation tools.
 
-Software website: [http://rcenvironment.de](http://rcenvironment.de)
+Software website: [http://rcenvironment.de](http://dlr-sc.github.io/rce-website/)
 
 ##### Get RCE
 On Windows, a single zip file is provided to set up client and server installations.
