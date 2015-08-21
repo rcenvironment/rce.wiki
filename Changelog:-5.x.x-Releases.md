@@ -3,6 +3,7 @@
 * Fixed error when integrating a tool using a template of type 'Common'
  
 ***
+***
 
 ##### RCE 5.2.0 (released at 25 August 2014)
 
@@ -42,6 +43,7 @@
 * Improved documentation of string security filter
 * Added documentation for placeholder value files used in headless mode 
 
+***
 ***
 
 ##### RCE 5.1.0 (released at 25 July 2014)
@@ -98,12 +100,14 @@
 * Extended the user guide with help for integrating tools in RCE 
 
 ***
+***
 
 ##### RCE 5.0.2 (released at 26 June 2014)
 
 * Some fixes regarding the optimizer component 
 * Minor fixes 
 
+***
 ***
 
 ##### RCE 5.0.1 (released at 12 June 2014)
@@ -112,6 +116,7 @@
 * Some fixes regarding connections (auto-connect, copy&paste, ...)
 * Provided dynamic help in script component again 
 
+***
 ***
 
 ##### RCE 5.0.0 (released at 15 May 2014)
