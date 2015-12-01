@@ -1,11 +1,11 @@
-##### RCE 5.2.1 (released at 29 August 2014)
+##### RCE 5.2.1 - Springtime Cooler (released at 29 August 2014)
 
 * Fixed error when integrating a tool using a template of type 'Common'
  
 ***
 ***
 
-##### RCE 5.2.0 (released at 25 August 2014)
+##### RCE 5.2.0 - Springtime Cooler (released at 25 August 2014)
 
 ###### General
 
@@ -46,7 +46,7 @@
 ***
 ***
 
-##### RCE 5.1.0 (released at 25 July 2014)
+##### RCE 5.1.0 - Springtime Cooler (released at 25 July 2014)
 
 ###### GUI
 
@@ -102,7 +102,7 @@
 ***
 ***
 
-##### RCE 5.0.2 (released at 26 June 2014)
+##### RCE 5.0.2 - Springtime Cooler (released at 26 June 2014)
 
 * Some fixes regarding the optimizer component 
 * Minor fixes 
@@ -110,7 +110,7 @@
 ***
 ***
 
-##### RCE 5.0.1 (released at 12 June 2014)
+##### RCE 5.0.1 - Springtime Cooler (released at 12 June 2014)
 
 * Some fixes regarding the deletion of workflows
 * Some fixes regarding connections (auto-connect, copy&paste, ...)
@@ -119,7 +119,7 @@
 ***
 ***
 
-##### RCE 5.0.0 (released at 15 May 2014)
+##### RCE 5.0.0 - Springtime Cooler (released at 15 May 2014)
 
 ###### Workflow components 
 
