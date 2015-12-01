@@ -1,4 +1,4 @@
-##### RCE 6.3.0 (released at 29 July 2015)
+##### RCE 6.3.0 - Kapalua Butterfly (released at 29 July 2015)
 
 ###### Synopsis
 
@@ -51,7 +51,7 @@
 
 ***
 ***
-##### RCE 6.2.1 (released at 24 June 2015)
+##### RCE 6.2.1 - Kapalua Butterfly (released at 24 June 2015)
 
 * Fixed broken directory structure for files and directories, which are received as input values by the script component and by integrated tools
 * Removed reliably XSLT mapping files from working directories of integrated CPACS tools (in some cases they are left)
@@ -61,7 +61,7 @@
 ***
 ***
 
-##### RCE 6.2.0 (released at 12 June 2015)
+##### RCE 6.2.0 - Kapalua Butterfly (released at 12 June 2015)
 
 ###### Synopsis
 
@@ -122,7 +122,7 @@
 ***
 ***
 
-##### RCE 6.1.0 (released at 16 April 2015)
+##### RCE 6.1.0 - Kapalua Butterfly (released at 16 April 2015)
 
 ###### Workflow Components 
 
@@ -214,7 +214,7 @@
 ***
 ***
 
-##### RCE 6.0.3 (released at 03 February 2015)
+##### RCE 6.0.3 - Kapalua Butterfly (released at 03 February 2015)
 
 * Reduced heap size (declared in rce.ini) for Windows 32bit version of RCE
 * Added configuration parameter for RCE profiles to the windows service installation script 
@@ -222,7 +222,7 @@
 ***
 ***
 
-##### RCE 6.0.2 (released at 28 January 2015)
+##### RCE 6.0.2 - Kapalua Butterfly (released at 28 January 2015)
 
 * Fixed tool integration wizard, which failed to integrate a tool under some certain circumstances
 * Converger and optimizer component sent value, whether the loop was converged/optimized on each iteration again (In 6.0.0 and 6.0.1, it was sent only once at the end as loop was converged/optimized) 
@@ -230,7 +230,7 @@
 ***
 ***
 
-##### RCE 6.0.1 (released at 28 January 2015)
+##### RCE 6.0.1 - Kapalua Butterfly (released at 28 January 2015)
 
 * Fixed scheduling of script component - problem occured if it was enabled, that the script component should run on each new input value 
 
@@ -238,7 +238,7 @@
 ***
 ***
 
-##### RCE 6.0.0 (released at 15 January 2015)
+##### RCE 6.0.0 - Kapalua Butterfly (released at 15 January 2015)
 
 ###### Workflow Editor
 
