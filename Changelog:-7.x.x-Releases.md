@@ -2,14 +2,14 @@
 
 * Fixed uploading of files and directories to remote RCE instances (users that run RCE 7.0.0 in a distributed RCE network should upgrade to 7.0.1 as soon as possible)
 * Fixed publishing of workflows (to make them available via remote access)
-* Fixed determining the optimal design values in the Optimizer in case 'Vector' as data type is used
+* Fixed determining the optimal design values in the Optimizer
 
 ##### RCE 7.0.0 - Blue Cobra (released at 25 November 2015)
 
 ###### Synopsis
 
 * New workflow components: Database, Evaluation Memory
-* Remote tool access via SSH connections (secure way to execute tools even if an untrusted network exists in between)
+* Remote tool access via SSH connections (secure way to execute tools even via untrusted networks)
 * Improved network communication system (scalability, generated system load)
 * Advances in fault-tolerant and (multi-)nested loops
 * Various bugfixes and improvements 
