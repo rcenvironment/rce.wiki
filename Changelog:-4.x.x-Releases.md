@@ -1,4 +1,4 @@
-##### RCE 4.2.0 (released at 7 February 2014)
+##### RCE 4.2.0 - Touchdown (released at 7 February 2014)
 
 
 * Added documentation for user and developer (see new documentation folder)
@@ -11,7 +11,7 @@
 ***
 ***
 
-##### RCE 4.1.0 (released at 20 December 2013)
+##### RCE 4.1.0 - Touchdown (released at 20 December 2013)
 
 * Component connections can now be directly selected and deleted in the workflow editor (required using the connection dialog before)
 * Improved automatic behaviour when connecting components in the editor
@@ -25,7 +25,7 @@
 ***
 ***
 
-##### RCE 4.0.1 (released at 4 December 2013)
+##### RCE 4.0.1 - Touchdown (released at 4 December 2013)
 
 * Fixed two issues missed in release testing
 	- Restored configuration tabs for deprecated Simple Wrapper component
@@ -34,7 +34,7 @@
 ***
 ***
 
-##### RCE 4.0.0 (released at 19 November 2013)
+##### RCE 4.0.0 - Touchdown (released at 19 November 2013)
 
 ###### GUI
 
