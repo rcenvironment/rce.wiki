@@ -83,6 +83,7 @@
 * Added correlation markers ("E#...") to connect observed errors on one machine to root causes that happened on another
 Linux .deb packages do not strictly require the OpenJDK JRE anymore (although this is still the tested and recommended option)
 * Added a startup option to run a headless instance without local components (--disable-components)
+* Addded system monitoring support that makes system information (like global RAM and CPU usage) available even for remote RCE instances (if enabled)
 
 ###### Performance
 
