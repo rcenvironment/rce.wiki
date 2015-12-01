@@ -1,4 +1,10 @@
-##### RCE 7.0.0 (released at 25 November 2015)
+##### RCE 7.0.1 - Blue Cobra (released at 01 December 2015)
+
+* Fixed uploading of files and directories to remote RCE instances (users that run RCE 7.0.0 in a distributed RCE network should upgrade to 7.0.1 as soon as possible)
+* Fixed publishing of workflows (to make them available via remote access)
+* Fixed determining the optimal design values in the Optimizer in case 'Vector' as data type is used
+
+##### RCE 7.0.0 - Blue Cobra (released at 25 November 2015)
 
 ###### Synopsis
 
@@ -97,6 +103,11 @@ Linux .deb packages do not strictly require the OpenJDK JRE anymore (although th
 * Increased the range of valid remote tool and workflow ids (names) and versions
 * Potentially risky characters are now prevented from being used in parameter strings (for example the backslash, or double quotes)
 
+###### Others/Misc
+
+* Fixed that on some Linux distributions clicking on web links in help view or PDF files caused the JVM to crash
+* The workflow list view shows workflow state icons
+
 ###### Internal
 
 * Various minor bugfixes and improvements
@@ -107,11 +118,6 @@ Linux .deb packages do not strictly require the OpenJDK JRE anymore (although th
 * Reworked start up validation and pre-workflow execution code to make it more maintainable
 * Improved handling of endpoint data of type 'Small Table' (workflow data browser, workflow console, etc.)
 * Improvements in workflow engine: robustness, failure handling 
-
-###### Others/Misc
-
-* Fixed that on some Linux distributions clicking on web links in help view or PDF files caused the JVM to crash
-* The workflow list view shows workflow state icons
 
 ***
 ***
