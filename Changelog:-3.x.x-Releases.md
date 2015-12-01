@@ -1,4 +1,4 @@
-##### RCE 3.2.0 (released at 24 September 2013)
+##### RCE 3.2.0 - Honolulu Juicer (released at 24 September 2013)
 
 * improved handling of long-lasting remote component initializations
 * fixed validation errors not showing up in log
@@ -29,7 +29,7 @@
 ***
 ***
 
-##### RCE 3.1.0 (released at 27 August 2013)
+##### RCE 3.1.0 - Honolulu Juicer (released at 27 August 2013)
 
 * Fixed bug regarding boolean values sent within a workflow (workflow components always retrieved 'false' even the previous component sent 'true')
 * Added support for workflow control from within scripts executed with the Script component again
@@ -39,7 +39,7 @@
 ***
 ***
 
-##### RCE 3.0.0 (released at 2 August 2013)
+##### RCE 3.0.0 - Honolulu Juicer (released at 2 August 2013)
 
 * Added support for remote upload of large files
 * Unified data types of input values and output values which are used by workflow components (Note: all workflow files created with RCE < 3.0.0 will be updated by RCE when opening them for the first time)
