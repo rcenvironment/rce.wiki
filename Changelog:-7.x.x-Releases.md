@@ -9,7 +9,7 @@
 ###### Synopsis
 
 * New workflow components: Database, Evaluation Memory
-* Remote tool access via SSH connections (secure way to execute tools even via untrusted networks)
+* Remote tool access via SSH connections (secure way to execute tools across untrusted networks)
 * Improved network communication system (scalability, generated system load)
 * Advances in fault-tolerant and (multi-)nested loops
 * Various bugfixes and improvements 
@@ -24,14 +24,14 @@
 
 * Enhanced Workflow Execution Wizard
   * Added ability to assign RCE instances to multiple selected workflow components in one step
-  * Added feature to assign any remote RCE instance randomly
-  * Added ability to group the table with the workflow components by its type
+  * Added ability to assign any remote RCE instance randomly
+  * Added ability to group the table with the workflow components by workflow component type
   * Improved filter options
   * Added full-text search for the table with the workflow components
   * Prevent from closing wizard immediately after opened in highly distributed environments
-* Reviewed and improved log messages of all workflow components
+* Reviewed and improved all workflow-related log messages
 * Reworked nested-loop capability so that multi-nested loops are possible (introduced more restrict rules which are explained in the user guide and also in the workflow examples)
-* Extended the capability of fault-tolerant loops: each driver workflow component (Optimizer, Design of Experiments, Converger, Parametric Study) is able to decide about the fault-tolerance of the loop driven
+* Extended the capability of fault-tolerant loops: each driver workflow component (Optimizer, Design of Experiments, Converger, Parametric Study) is able to define the kind of fault-tolerance of the loop driven
 
 ###### Workflow Components
 
@@ -49,7 +49,7 @@
 
 ###### Workflow Editor
 
-* Extended validation for workflow components: error is shown if an input is not connected that is declared as required
+* Extended validation for workflow components: a validation error is shown if an input is not connected that is declared as required
 * Improved routing so that labels do not interfere with connection lines anymore
 
 ###### Workflow Files
@@ -60,15 +60,15 @@
 ###### Workflow Data Browser
 
 * Log messages of workflow components are completely available in the workflow data browser
-* Error log messages are aggregated for a workflow in one single log file which is made available in the workflow data browser
-* The workflow file for each executed workflow is available in the workflow data browser
+* Error log messages are aggregated for a workflow in one single log file which is available in the workflow data browser
+* The workflow file for each workflow executed is available in the workflow data browser
 * XPaths of dynamic inputs/outputs of XML and CPACS workflow components are shown in the workflow data browser
 * Changed default for storing workflow data (formerly: history data): they are stored by default for all workflow components now (can still be disabled)
 
 ###### Tool Integration
 
 * Added support for user documentation (one single PDF or *.txt file; max 50 MB)
-* Added a so called "Tool run imitation mode": kind of dummy behavior can be defined for integrated tools that imitates the actual tool run (useful to test workflow logic or debug certain tools in a loop)
+* Added a so called "Tool run imitation mode": kind of a dummy behavior can be defined for integrated tools that imitates the actual tool run (useful to test workflow logic or debug certain tools in a loop)
 * Copying of integrated tools is always done sequentially (to avoid I/O load peaks at workflow start if many tools of a workflow need to be copied)
 * Default working directory of tools is not the RCE's temp directory anymore (as this results in using the RCE's temp directory even if the working directories are used for inspection during and after workflow execution)
 * Default handling and default execution constraints can be defined for inputs by the tool integrator when integrating the tool
@@ -106,12 +106,12 @@ Linux .deb packages do not strictly require the OpenJDK JRE anymore (although th
 
 ###### Others/Misc
 
-* Fixed that on some Linux distributions clicking on web links in help view or PDF files caused the JVM to crash
+* Fixed that on some Linux distributions clicking on web links in the help view or in PDF files caused the JVM to crash
 * The workflow list view shows workflow state icons
 
 ###### Internal
 
-* Various minor bugfixes and improvements
+* Various bugfixes and improvements
 * Improved database update methods, guarded against opening a database that was created with a future version of RCE 
 * Global lock for XML mapping to avoid memory peaks if big XML files are processed
 * Updated TiGL Viewer binaries to version 2.1.6
