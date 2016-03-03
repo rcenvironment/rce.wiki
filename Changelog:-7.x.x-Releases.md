@@ -1,3 +1,10 @@
+##### RCE 7.0.2 - Blue Cobra (released at 03 March 2016)
+
+* Fixed target instance selection that was broken after workflow update; issue directly affects tool execution via remote access (again, a tool is executed on specified target instance even if it is available on multiple instances in the network)
+* Fixed minor resource leaks in network layer (one was caused by 'long-running' connections having a considerable amount of traffic, the other was caused by connection attempts that failed because of version mismatch)
+* Fixed storing of directories in the data management that contain many files (issue affects also the transfer of directories that contain many files)
+* Increased fault-tolerance in case a deletion behavior for the working directory of an integrated tool is selected that is not supported anymore by the integrated tool
+
 ##### RCE 7.0.1 - Blue Cobra (released at 01 December 2015)
 
 * Fixed uploading of files and directories to remote RCE instances (users that run RCE 7.0.0 in a distributed RCE network should upgrade to 7.0.1 as soon as possible)
