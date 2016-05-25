@@ -1,3 +1,91 @@
+
+##### RCE 7.1.0 - Blue Cobra (released at 24 May 2016)
+
+###### Synopsis
+
+* Workflow Editor: Fixed a bug in copy&paste of components that caused connections between components to malfunction
+* Made documentation available from within RCE
+* Added a navigable thumbnail view of the workflow editor
+* Improved robustness (esp. during workflow execution and loading data from data management)
+* Improved handling and capabilities regarding fault-tolerant loops
+* Various bugfixes and improvements
+
+###### Workflow Editor
+
+* Fixed a bug in copy&paste of components that caused connections between components to malfunction
+* Unified zooming, scrolling and panning (Ctrl + mouse wheel or Ctrl + '+'/'-' for zooming, mouse wheel for scrolling, Space for panning)
+* Slightly altered size of components and grid to enhance symmetric layouts
+* Added possibility to make bendpoints of custom connection paths snap to the grid
+
+###### Workflow Components
+
+* Cluster: Added capability to cancel execution
+* Converger: Added possibility to define behavior if convergence is not reached within check limit (Ignore, fail or send 'not-a-value')
+* Converger: Added per-input convergence indicator output
+* Database: Enhanced handling of different result set entry types
+* Evaluation Memory: Added support for failure tolerant loops
+* Evaluation Memory: Added capability to store failure results
+* Evaluation Memory: Added capability to use precalculation file
+* Optimizer: Removed usage of precalculation file as Evaluation Memory component provides this functionality
+* Output Writer: Added new placeholders "Original filename" and "Execution count" for target file or director
+* Script: Added support for data type "Matrix"
+* Script: Execution can be cancelled during script evaluation
+* XML Merger: Added functionality to receive the mapping file as an input
+* XML Merger: Fixed a bug when simultaneously editing mapping files in different XML merger components
+
+###### Workflow Data Browser
+
+* Fixed data export in case of multiple simultaneous exports
+* Improved robustness when loading directories
+
+###### Tool Integration
+
+* Added capability to revoke documentation of integrated tools
+* When cancelling the execution of an integrated tool the related native processes are terminated now
+* Fixed execution location (tool or working directory) of pre and post execution scripts
+* CPACS tools: Added capability to write 'not-a-value' as CPACS result file
+
+###### GUI Misc
+
+* Made documentation (User Guide, Components Help, Tool Integration Help, Developer Guide) available from within RCE (Help -> Help Contents)
+* Added a navigable thumbnail view (named Outline) of the workflow editor (if it's not present open it via Window -> Show View -> Outline)
+* Made "Execute Workflow" accessible via "Run" menu
+* Made "Advanced" tab in Properties view read-only
+* Fixed entries in the Log view which got mixed up between instances in certain cases
+* Fixed button activation the in Network view
+* Fixed a bug that caused the Network view to be missing on Windows 8.1 and Windows 10
+
+###### Workflow Execution
+
+* Made workflow loading more robust against parsing errors
+* Fixed data type conversion if data of different but convertible data types is exchanged between workflow components
+* Added capability to distinguish between failure types in fault-tolerant loops (component crashed vs. component couldn't calculate result due to inputs received) and to define behavior for both cases individually
+* Fixed storing of previously selected target instances when executing a workflow
+
+###### Remote Access
+
+* Added possibility to use key file authentication for SSH Remote Access
+* Published workflows are now also usable in RCE instances connected via SSH Remote Access
+* Improved the behavior when the internal workflow template was outdated by component changes
+
+###### Documentation
+
+* Various minor improvements in documentation (User Guide, Components Help, Tool Integration Help, Developer Guide)
+* Added documentation for fault-tolerant loops
+
+###### Internal
+
+* Set a limit for total thread usage
+* Reduced thread usage when executing workflows
+* Fixed parallel execution of certain background tasks
+* Improved performance of certain bulk operations (e.g. console output handling)
+* Improved maintainability of the workflow engine
+* Various minor bugfixes and improvements
+
+
+***
+
+
 ##### RCE 7.0.2 - Blue Cobra (released at 03 March 2016)
 
 * Fixed target instance selection that was broken after workflow update; issue directly affects tool execution via remote access (again, a tool is executed on specified target instance even if it is available on multiple instances in the network)
