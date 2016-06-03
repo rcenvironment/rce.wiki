@@ -1,3 +1,8 @@
+##### RCE 7.1.1 - Blue Cobra (released at 03 June 2016)
+
+* Fixed internal problem which prevented the RCE startup on Windows Server 2012 R2 (technical background: dependency of target platform bundle could not be resolved)
+* Removed timeout when starting a component (technical background: the timeout caused problems with long running tool copy operations) and increased some other timeouts
+* Some minor fixes
 
 ##### RCE 7.1.0 - Blue Cobra (released at 24 May 2016)
 
