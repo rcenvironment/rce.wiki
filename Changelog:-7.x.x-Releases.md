@@ -1,3 +1,9 @@
+##### RCE 7.1.2 - Blue Cobra (released at 21 June 2016)
+
+* Fixed Optimizer component's runtime/results view and some internal problems in the Optimizer component
+* Fixed some problems with external file references in workflows (relevant for scripts in Script and Cluster component and for mapping files in XML Merger component)
+* Few other minor fixes
+
 ##### RCE 7.1.1 - Blue Cobra (released at 03 June 2016)
 
 * Fixed internal problem which prevented the RCE startup on Windows Server 2012 R2 (technical background: dependency of target platform bundle could not be resolved)
