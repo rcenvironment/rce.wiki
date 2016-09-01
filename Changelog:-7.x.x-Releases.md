@@ -1,6 +1,5 @@
 ##### RCE 7.1.3 - Blue Cobra (released at 31 August 2016)
-
-* We highly recommend to update to RCE 7.1.3. In prior versions a bug could make your workflow unusable (see next bullet for details)
+**Note: We highly recommend to update to RCE 7.1.3. In prior versions a bug could make your workflow unusable (see first bullet for details)**
 
 * Fixed a bug in the workflow file encoding mechanism. It caused workflow files to grow until they couldn't be opened anymore. This happened when workflow labels contained special characters like umlauts.
 * Fixed a bug in Parametric Study component's runtime view that prevented forwarding values from being shown
