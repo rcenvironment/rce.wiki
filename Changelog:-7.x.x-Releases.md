@@ -1,3 +1,8 @@
+##### RCE 7.1.4 - Blue Cobra (released at 28 September 2016)
+* Fixed a bug with very large float entries in data type Smalltable, Vector and Matrix. It could make workflows hang indefinitely.
+* Fixed a value overflow in data type Integer
+* Fixed a bug in the Design of Experiments component when loading custom tables. When using scientific notation the first entry was misinterpreted.
+
 ##### RCE 7.1.3 - Blue Cobra (released at 31 August 2016)
 **Note: We highly recommend to update to RCE 7.1.3. In prior versions a bug could make your workflow unusable (see first bullet for details)**
 
