@@ -1,3 +1,7 @@
+##### RCE 7.1.5 - Blue Cobra (released at 10 November 2016)
+* Fixed a bug that caused integrated tools with a dot in their name not to open their tool documentation correctly.
+* Fixed a bug in the Workflow Data Browser where workflow data was shown incorrect under some rare circumstances.
+
 ##### RCE 7.1.4 - Blue Cobra (released at 28 September 2016)
 * Fixed a bug with very large float entries in data type Smalltable, Vector and Matrix. It could make workflows hang indefinitely.
 * Fixed a value overflow in data type Integer
