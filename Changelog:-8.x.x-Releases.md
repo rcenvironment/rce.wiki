@@ -1,3 +1,9 @@
+##### RCE 8.0.1 - Red Snapper (released at 16 December 2016)
+
+* Fixed a bug in Script component's help which showed another component's help
+* Fixed a bug when deleting forwarding inputs of driver components (Converger, Design of Experiments, Optimizer, Parametric Study)
+* Fixed a bug in the Design of Experiments component where design values were not stored correctly in the data management. As a result the nodes "table.csv" and "result.csv" in the Workflow Data Browser showed wrong content. Nevertheless the correct design values were sent to the workflow.
+
 ##### RCE 8.0.0 - Red Snapper (released at 06 December 2016)
 
 ###### Synopsis
