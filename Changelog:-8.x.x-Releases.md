@@ -1,3 +1,9 @@
+##### RCE 8.0.2 - Red Snapper (released at 07 March 2017)
+
+* Fixed a bug in the CPACS Tool Integration which resulted in a failed output mapping, if the CPACS tool was configured to "Use a new working directory on each run" and to "Copy tool to working directory on each run" and the "Only run on changed inputs" feature was enabled
+* Fixed a bug in the CPACS Tool Integration which prevented the correct forwarding of additionally cached values, if the "Only run on changed inputs" feature was enabled
+* Minor adjustments to debug and log messages
+
 ##### RCE 8.0.1 - Red Snapper (released at 16 December 2016)
 
 * Fixed a bug in Script component's help which showed another component's help
