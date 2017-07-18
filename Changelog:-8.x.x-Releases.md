@@ -6,6 +6,8 @@
 * Added a dialog for profile selection at start up ("rce -p"), which also supports changing the default profile
 * Dropped support for 32-bit operating systems
 
+***
+
 ###### Workflow Editor
 
 * Enhanced zooming capabilities
