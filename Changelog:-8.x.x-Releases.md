@@ -1,3 +1,12 @@
+##### RCE 8.1.1 - Red Snapper (released at 17 November 2017)
+
+* Internal improvements to enhance building RCE as an external developer
+* Improved and expanded the user and developer guides
+* Fixed bugs in fault tolerant loop's button activation and runtime behavior
+* Fixed a bug that caused tools and workflows executed via SSH connections to create an additional (incorrect) directory level when writing to an output
+* Fixed a bug in CPACS Tool Integration that caused tool imitation mode not to work properly
+* Several minor fixes
+
 ##### RCE 8.1.0 - Red Snapper (released July 14, 2017)
 
 ###### Synopsis
