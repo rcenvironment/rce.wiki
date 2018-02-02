@@ -7,7 +7,7 @@
 * Fixed a bug in CPACS Tool Integration that caused tool imitation mode not to work properly
 * Several minor fixes
 
-##### RCE 8.1.0 - Red Snapper (released at July 14 2017)
+##### RCE 8.1.0 - Red Snapper (released at 14 July 2017)
 
 ###### Synopsis
 
