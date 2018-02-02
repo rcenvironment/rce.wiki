@@ -1,6 +1,6 @@
 ##### RCE 8.2.0 - Red Snapper (released at 02 February 2018)
 
-* Changelog coming soon...
+_* Changelog coming soon..._
 
 ##### RCE 8.1.1 - Red Snapper (released at 17 November 2017)
 
