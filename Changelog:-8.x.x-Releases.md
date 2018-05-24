@@ -1,3 +1,8 @@
+##### RCE 8.2.1 - Red Snapper (released at 24 May 2018)
+
+* Fixed a bug in the Optimizer component. Lower and upper bounds were not applied properly when using the input data type Vector
+* Minor internal fixes and improvements
+
 ##### RCE 8.2.0 - Red Snapper (released at 02 February 2018)
 
 ###### Synopsis
