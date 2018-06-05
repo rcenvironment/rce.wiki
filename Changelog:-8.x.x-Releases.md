@@ -1,3 +1,8 @@
+##### RCE 8.2.2 - Red Snapper (released at 30 May 2018)
+
+* Upgraded external librariers (Apache MINA, SSHD) to fix an SSH connection issue that occurs due to changes in Java version 8u161
+
+
 ##### RCE 8.2.1 - Red Snapper (released at 24 May 2018)
 
 * Fixed a bug in the Optimizer component. Lower and upper bounds were not applied properly when using the input data type Vector
