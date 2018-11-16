@@ -1,16 +1,34 @@
-##### RCE 8.2.2 - Red Snapper (released at 30 May 2018)
+##### RCE 8.2.3 - Red Snapper (released on Nov 15, 2018)
+
+###### Workflow Engine
+
+* Significantly reduced the RAM usage of workflow and component hosts
+* Added rate limiting for remote component initialization to prevent network timeouts in complex workflows
+* Fixed an issue that prevented workflows from being cancelled in the "preparing" state
+
+###### Security
+
+* Addressed several security issues by upgrading libraries and securing the way archives are unpacked internally ("Zip Slip" vulnerability)
+
+###### Misc/Internal
+
+* Improved, compacted and reduced log output
+* Added unit tests for internal archive handling
+* Added automatic debug-level logging of large network messages
+
+##### RCE 8.2.2 - Red Snapper (released on May 30, 2018)
 
 * Upgraded external librariers (Apache MINA, SSHD) to fix an SSH connection issue that occurs due to changes in Java version 8u161
 
 
-##### RCE 8.2.1 - Red Snapper (released at 24 May 2018)
+##### RCE 8.2.1 - Red Snapper (released on May 24, 2018)
 
 * Fixed a bug in the Optimizer component. Lower and upper bounds were not applied properly when using the input data type Vector
 * Minor fix in the TiGL Viewer process handling
 * Minor logging and other internal improvements
 
 
-##### RCE 8.2.0 - Red Snapper (released at 02 February 2018)
+##### RCE 8.2.0 - Red Snapper (released on February 02, 2018)
 
 ###### Synopsis
 
@@ -63,7 +81,7 @@
 * Various code quality, log output, and build process improvements
 
 
-##### RCE 8.1.1 - Red Snapper (released at 17 November 2017)
+##### RCE 8.1.1 - Red Snapper (released on November 17, 2017)
 
 * Internal improvements to enhance building RCE as an external developer
 * Improved and expanded the user and developer guides
@@ -72,7 +90,7 @@
 * Fixed a bug in CPACS Tool Integration that caused tool imitation mode not to work properly
 * Several minor fixes
 
-##### RCE 8.1.0 - Red Snapper (released at 14 July 2017)
+##### RCE 8.1.0 - Red Snapper (released July 14, 2017)
 
 ###### Synopsis
 
@@ -127,19 +145,19 @@
 * Eliminated the need to copy the Dakota binaries to a temporary location on every start
 * Migrated the build process to JDK 8 and Maven >= 3.2.0 (which are now also required for building RCE)
 
-##### RCE 8.0.2 - Red Snapper (released at 07 March 2017)
+##### RCE 8.0.2 - Red Snapper (released on March 07, 2017)
 
 * Fixed a bug in the CPACS Tool Integration which resulted in a failed output mapping, if the CPACS tool was configured to "Use a new working directory on each run" and to "Copy tool to working directory on each run" and the "Only run on changed inputs" feature was enabled
 * Fixed a bug in the CPACS Tool Integration which prevented the correct forwarding of additionally cached values, if the "Only run on changed inputs" feature was enabled
 * Minor adjustments to debug and log messages
 
-##### RCE 8.0.1 - Red Snapper (released at 16 December 2016)
+##### RCE 8.0.1 - Red Snapper (released on December 16, 2016)
 
 * Fixed a bug in Script component's help which showed another component's help
 * Fixed a bug when deleting forwarding inputs of driver components (Converger, Design of Experiments, Optimizer, Parametric Study)
 * Fixed a bug in the Design of Experiments component where design values were not stored correctly in the data management. As a result the nodes "table.csv" and "result.csv" in the Workflow Data Browser showed wrong content. Nevertheless the correct design values were sent to the workflow.
 
-##### RCE 8.0.0 - Red Snapper (released at 06 December 2016)
+##### RCE 8.0.0 - Red Snapper (released on December 06, 2016)
 
 ###### Synopsis
 
