@@ -1,6 +1,6 @@
 Select a release track to see the individual changelogs:
 
-* [8.x.x Releases](https://github.com/rcenvironment/rce/wiki/Changelog:-8.x.x-Releases) (current)
+* [8.x.x Releases](https://github.com/rcenvironment/rce/wiki/Changelog:-8.x.x-Releases)
 * [7.x.x Releases](https://github.com/rcenvironment/rce/wiki/Changelog:-7.x.x-Releases)
 * [6.x.x Releases](https://github.com/rcenvironment/rce/wiki/Changelog:-6.x.x-Releases)
 * [5.x.x Releases](https://github.com/rcenvironment/rce/wiki/Changelog:-5.x.x-Releases)
