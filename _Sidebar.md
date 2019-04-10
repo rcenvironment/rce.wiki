@@ -1,5 +1,5 @@
 [Home](https://github.com/rcenvironment/rce/wiki)
 
-[Changelog (latest)](https://github.com/rcenvironment/rce/wiki/Changelog:-8.x.x-Releases)
+[Changelog (latest)](https://github.com/rcenvironment/rce/releases)
 
-[Changelog Overview](https://github.com/rcenvironment/rce/wiki/Changelog-Overview)
+[Pre-9.0 Changelogs](https://github.com/rcenvironment/rce/wiki/Changelog-Overview)
