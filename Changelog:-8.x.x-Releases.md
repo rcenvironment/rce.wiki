@@ -1,3 +1,24 @@
+##### RCE 8.3.0 (released on July 05, 2019)
+
+###### TiGL Viewer
+
+* Decoupled the distribution of TiGL Viewer from RCE (i.e., it is not included in RCE releases anymore)
+* Made the path of the TiGL Viewer configurable
+
+###### Libraries
+
+* Migrated all remaining uses of Jackson 1.x to Jackson 2.x (9.x.x backport)
+* Upgraded Jackson 2.9.8 to Jackson 2.9.9
+
+###### Licensing
+
+* Updated license information
+
+###### Bugfixes
+
+* Fixed minor NPEs
+
+
 ##### RCE 8.2.3 - Red Snapper (released on Nov 15, 2018)
 
 ###### Workflow Engine
